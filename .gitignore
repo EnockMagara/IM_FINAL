@@ -1,0 +1,5 @@
+# WordPress blog post files — not part of the project source
+wordpress-*.html
+
+# macOS
+.DS_Store
